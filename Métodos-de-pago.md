@@ -1,5 +1,5 @@
 # Pagos
-|            ID              |               8                |
+|            Id              |               8                |
 |----------------------------|--------------------------------|
 | Nombre                     | Métodos de pago                |
 | Descripción                | El usuario podrá ingresar dinero a su cuenta con el método de pago que prefiera.|
