@@ -1,5 +1,7 @@
 # Funciones
 
+## Ver Partidos En Directo
+
 | ID                         |               4                |
 |----------------------------|--------------------------------|
 | Nombre                     | Ver Partidos en Directo                  |
@@ -8,6 +10,7 @@
 | Estimación                 | 2 días                         |
 | Dependencias|  Que se haya realizado una apuesta en ese partido         |
 
+## Calculadora de Cuotas
 
 | ID                         |               5                |
 |----------------------------|--------------------------------|
