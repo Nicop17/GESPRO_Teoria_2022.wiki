@@ -1,6 +1,6 @@
 # Gestión de usuario
 
-_## Registrarse_
+## Registrarse
 
 | Identificador              |               1                |
 |----------------------------|--------------------------------|
@@ -11,7 +11,7 @@ _## Registrarse_
 | Dependencias               | + Que el DNI exista y sea válido, que sea mayor de edad + Que el correo electrónico exista + El nombre de usuario no está registrado + Contraseña introducida válida |
 
 
-_## Iniciar Sesión_
+## Iniciar Sesión
 
 | Identificador              |               2                |
 |----------------------------|--------------------------------|
