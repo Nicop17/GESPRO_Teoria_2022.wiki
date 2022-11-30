@@ -22,4 +22,5 @@
 | Descripción                | El usuario podrá crear una apuesta una vez haya iniciado sesión. El usuario podrá añadir el número de cuotas que este mismo quiera.                    |
 | Condiciones de satisfacción| 1.  El usuario tiene dinero introducido en la aplicación 
 2.  El usuario establece el dinero apostado y la(s) cuota(s)               |
+
 | Estimación                 | 3 días                         |
