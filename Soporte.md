@@ -11,8 +11,8 @@
 # Asistencia técnica
 | ID                         |               7                                                                              |
 |----------------------------|----------------------------------------------------------------------------------------------|
-| Nombre                     | Métodos de pagos                                                                             |
-| Descripción                | El usuario podrá ingresar dinero a su cuenta con el método de pago que prefiera.             |                                                                                 
-| Condiciones de satisfacción| El usuario realiza un ingreso con un método de pago válido                                   |
-| Estimación                 | 1 días                                                                                       |
-| Dependencias               | Que el usuario tenga fondos suficientes para realizar el ingreso que desee en dicho método   |
+| Nombre                     | Configuración de la cuenta                                                                   |
+| Descripción                | El usuario podrá hacer los ajustes necesarios relacionados con su cuenta, nombre, dirección de facturación, método de pago, ingresos...                                                                                                           |                                                                                 
+| Condiciones de satisfacción| El usuario realiza cualquier cambio de que sea válido relacionado con su cuenta.             |
+| Estimación                 | 3 días                                                                                       |
+| Dependencias               | Que el usuario haya creado exitosamente la cuenta que usará para hacer las apuestas          |
