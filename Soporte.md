@@ -1,4 +1,5 @@
 # Asistencia técnica
+## Cuotas decimales y fraccionadas
 | ID                         |               6                                                                       |
 |----------------------------|-------------------------------------------------------------------------------------- |
 | Nombre                     | Cuotas decimales y fraccionadas                                                       |
