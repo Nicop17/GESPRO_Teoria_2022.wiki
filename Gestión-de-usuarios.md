@@ -15,11 +15,9 @@
 |----------------------------|--------------------------------|
 | Nombre                     | Iniciar sesión                 |
 | Descripción                | Se podrá acceder a la función de iniciar sesión una vez se haya registrado el usuario en la aplicación. Cada vez que cierre la aplicación será necesario que el usuario inicie sesión|
-| Condiciones de satisfacción| * El usuario tendrá que introducir su usuario y contraseña correctamente
-El usuario introducido tiene que coincidir junto a su contraseña|
+| Condiciones de satisfacción| * El usuario tendrá que introducir su usuario y contraseña correctamente * El usuario introducido tiene que coincidir junto a su contraseña|
 | Estimación                 | 1,5 días                         |
-| Dependencias               | * El usuario se ha registrado previamente
-Que el usuario y la contraseña sean del mismo usuario |
+| Dependencias               | * El usuario se ha registrado previamente * Que el usuario y la contraseña sean del mismo usuario |
 
 
 
