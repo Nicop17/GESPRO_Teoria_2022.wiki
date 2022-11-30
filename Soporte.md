@@ -8,7 +8,7 @@
 | Estimación                 | 2 días                                                                                |
 | Dependencias               | Que entre en la aplicación para ver las cuotas a las que quiere apostar               |
 
-# Asistencia técnica
+## Configuración de la cuenta
 | ID                         |               7                                                                              |
 |----------------------------|----------------------------------------------------------------------------------------------|
 | Nombre                     | Configuración de la cuenta                                                                   |
