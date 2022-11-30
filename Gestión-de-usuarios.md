@@ -2,7 +2,7 @@
 
 ## Registrarse
 
-| Id                         |               1                |
+| ID                         |               1                |
 |----------------------------|--------------------------------|
 | Nombre                     | Registrarse                    |
 | Descripción                | Los usuarios podrán registrarse en la aplicación introduciendo el DNI del usuario, un correo electrónico, un nombre de usuario y una contraseña|
@@ -13,7 +13,7 @@
 
 ## Iniciar Sesión
 
-| Id                         |               2                |
+| ID                         |               2                |
 |----------------------------|--------------------------------|
 | Nombre                     | Iniciar sesión                 |
 | Descripción                | Se podrá acceder a la función de iniciar sesión una vez se haya registrado el usuario en la aplicación. Cada vez que cierre la aplicación será necesario que el usuario inicie sesión|
@@ -24,7 +24,7 @@
 ## Hacer Apuesta
 
 
-| Id                         |               3                |
+| ID                         |               3                |
 |----------------------------|--------------------------------|
 | Nombre                     | Hacer Apuesta                  |
 | Descripción                | El usuario podrá crear una apuesta una vez haya iniciado sesión. El usuario podrá añadir el número de cuotas que este mismo quiera.                    |
