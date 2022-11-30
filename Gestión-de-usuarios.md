@@ -21,7 +21,7 @@
 | Estimación                 | 1,5 días                         |
 | Dependencias               | * El usuario se ha registrado previamente * Que el usuario y la contraseña sean del mismo usuario |
 
-
+## Hacer Apuesta
 
 
 | Identificador              |               3                |
