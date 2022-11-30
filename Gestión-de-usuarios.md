@@ -8,7 +8,7 @@
 | Descripción                | Los usuarios podrán registrarse en la aplicación introduciendo el DNI del usuario, un correo electrónico, un nombre de usuario y una contraseña|
 | Condiciones de satisfacción| <ul><li>Introducir DNI con 8 números y una letra</li><li>El usuario tendrá que verificar su correo electrónico</li><li>Nombre de usuario único que no esté registrado</li><li>Contraseña con más de 8 caracteres, y al menos, una letra mayúscula, otra minúscula, un número y un símbolo</li></ul>|
 | Estimación                 | 2,5 días                         |
-| Dependencias               | + Que el DNI exista y sea válido, que sea mayor de edad + Que el correo electrónico exista + El nombre de usuario no está registrado + Contraseña introducida válida |
+| Dependencias               | <ul><li>Que el DNI exista y sea válido, que sea mayor de edad</li><li>Que el correo electrónico exista</li><li>El nombre de usuario no está registrado</li><li>Contraseña introducida válida</li></ul>|
 
 
 ## Iniciar Sesión
