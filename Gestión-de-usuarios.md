@@ -20,6 +20,7 @@
 |----------------------------|--------------------------------|
 | Nombre                     | Hacer Apuesta                  |
 | Descripción                | El usuario podrá crear una apuesta una vez haya iniciado sesión. El usuario podrá añadir el número de cuotas que este mismo quiera.                    |
-| Condiciones de satisfacción| * El usuario tiene dinero introducido en la aplicación 
+| Condiciones de satisfacción| 
+* El usuario tiene dinero introducido en la aplicación 
 * El usuario establece el dinero apostado y la(s) cuota(s)                 |
 | Estimación                 | 3 días                         |
