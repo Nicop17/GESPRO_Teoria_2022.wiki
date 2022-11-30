@@ -6,3 +6,12 @@
 | Condiciones de satisfacción| El usuario realiza una apuesta con cualquiera de los tipos de cuotas                  |
 | Estimación                 | 2 días                                                                                |
 | Dependencias               | Que entre en la aplicación para ver las cuotas a las que quiere apostar               |
+
+# Asistencia técnica
+| ID                         |               7                                                                              |
+|----------------------------|----------------------------------------------------------------------------------------------|
+| Nombre                     | Métodos de pagos                                                                             |
+| Descripción                | El usuario podrá ingresar dinero a su cuenta con el método de pago que prefiera.             |                                                                                 
+| Condiciones de satisfacción| El usuario realiza un ingreso con un método de pago válido                                   |
+| Estimación                 | 1 días                                                                                       |
+| Dependencias               | Que el usuario tenga fondos suficientes para realizar el ingreso que desee en dicho método   |
