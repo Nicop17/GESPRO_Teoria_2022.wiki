@@ -9,3 +9,19 @@
 - Nombre de usuario único que no esté registrado
 - Contraseña con más de 8 caracteres, y al menos, una letra mayúscula, otra minúscula, un número y un símbolo.|
 | Estimación                 | 2,5 días                         |
+
+
+
+
+
+
+
+
+
+
+| Identificador              |               3                |
+|----------------------------|--------------------------------|
+| Nombre                     | Hacer Apuesta                  |
+| Descripción                | El usuario podrá crear una apuesta una vez haya iniciado sesión. El usuario podrá añadir el número de cuotas que este mismo quiera.                    |
+| Condiciones de satisfacción| * El usuario tiene dinero introducido en la apliación * El usuario establece el dinero apostado y la(s) cuota(s)                 |
+| Estimación                 | 3 días                         |
