@@ -1,5 +1,7 @@
 # Gestión de usuario
 
+## Registrarse
+
 | Identificador              |               1                |
 |----------------------------|--------------------------------|
 | Nombre                     | Registrarse                    |
